@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+<rect width="1080" height="1920" fill="#0C2C27"/>
+<rect x="0" y="0" width="1080" height="14" fill="#C9A34C"/>
+<text x="80" y="330" font-family="Helvetica,Arial,sans-serif" font-size="34" font-weight="bold" fill="#C9A34C" letter-spacing="4">A MECÂNICA</text>
+<text x="80" y="440" font-family="Helvetica,Arial,sans-serif" font-size="68" font-weight="bold" fill="#FFFFFF">Duas partes.</text>
+<circle cx="96" cy="538" r="8" fill="#C9A34C"/>
+<text x="130" y="552" font-family="Helvetica,Arial,sans-serif" font-size="36" fill="#D6D2C8">FUNDO COMUM: a parte que se acumula e</text>
+<text x="130" y="598" font-family="Helvetica,Arial,sans-serif" font-size="36" fill="#D6D2C8">vira o seu crédito.</text>
+<circle cx="96" cy="664" r="8" fill="#C9A34C"/>
+<text x="130" y="678" font-family="Helvetica,Arial,sans-serif" font-size="36" fill="#D6D2C8">TAXA DE ADMINISTRAÇÃO: o preço do</text>
+<text x="130" y="724" font-family="Helvetica,Arial,sans-serif" font-size="36" fill="#D6D2C8">serviço — no prazo de 200 meses, 18,36%</text>
+<text x="130" y="770" font-family="Helvetica,Arial,sans-serif" font-size="36" fill="#D6D2C8">do crédito.</text>
+<circle cx="96" cy="836" r="8" fill="#C9A34C"/>
+<text x="130" y="850" font-family="Helvetica,Arial,sans-serif" font-size="36" fill="#D6D2C8">A soma das duas é a parcela. Ela é</text>
+<text x="130" y="896" font-family="Helvetica,Arial,sans-serif" font-size="36" fill="#D6D2C8">sabida antes de assinar.</text>
+<text x="80" y="996" font-family="Helvetica,Arial,sans-serif" font-size="38" font-weight="bold" fill="#C9A34C">Não existe juros aqui. Existe taxa: um</text>
+<text x="80" y="1044" font-family="Helvetica,Arial,sans-serif" font-size="38" font-weight="bold" fill="#C9A34C">valor fixo, informado, que não cresce</text>
+<text x="80" y="1092" font-family="Helvetica,Arial,sans-serif" font-size="38" font-weight="bold" fill="#C9A34C">sobre si mesmo.</text>
+<text x="80" y="1560" font-family="Helvetica,Arial,sans-serif" font-size="26" font-weight="bold" fill="#969690" opacity="0.7">VTR CONSÓRCIOS</text>
+</svg>
