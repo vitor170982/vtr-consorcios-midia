@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+<rect width="1080" height="1920" fill="#F6F3EC"/>
+<rect x="0" y="0" width="1080" height="14" fill="#C9A34C"/>
+<text x="80" y="330" font-family="Helvetica,Arial,sans-serif" font-size="34" font-weight="bold" fill="#AA5A16" letter-spacing="4">A PARCELA CHEIA, PARTIDA</text>
+<text x="80" y="440" font-family="Helvetica,Arial,sans-serif" font-size="64" font-weight="bold" fill="#1A2433">Para onde vai</text>
+<text x="80" y="516" font-family="Helvetica,Arial,sans-serif" font-size="64" font-weight="bold" fill="#1A2433">cada real.</text>
+<text x="80" y="652" font-family="Helvetica,Arial,sans-serif" font-size="34" font-weight="bold" fill="#AA5A16">FUNDO COMUM</text>
+<text x="80" y="710" font-family="Helvetica,Arial,sans-serif" font-size="32" fill="#3A4553">R$ 1.500,00 por mês</text>
+<text x="80" y="774" font-family="Helvetica,Arial,sans-serif" font-size="32" fill="#3A4553">Vira o seu crédito. É</text>
+<text x="80" y="816" font-family="Helvetica,Arial,sans-serif" font-size="32" fill="#3A4553">dinheiro que volta</text>
+<text x="80" y="858" font-family="Helvetica,Arial,sans-serif" font-size="32" fill="#3A4553">para você na carta.</text>
+<text x="580" y="652" font-family="Helvetica,Arial,sans-serif" font-size="34" font-weight="bold" fill="#AA5A16">TAXA</text>
+<text x="580" y="710" font-family="Helvetica,Arial,sans-serif" font-size="32" fill="#3A4553">R$ 275,40 por mês</text>
+<text x="580" y="774" font-family="Helvetica,Arial,sans-serif" font-size="32" fill="#3A4553">É o preço do serviço</text>
+<text x="580" y="816" font-family="Helvetica,Arial,sans-serif" font-size="32" fill="#3A4553">da administradora,</text>
+<text x="580" y="858" font-family="Helvetica,Arial,sans-serif" font-size="32" fill="#3A4553">fixo em 18,36% do</text>
+<text x="580" y="900" font-family="Helvetica,Arial,sans-serif" font-size="32" fill="#3A4553">crédito em 200</text>
+<text x="580" y="942" font-family="Helvetica,Arial,sans-serif" font-size="32" fill="#3A4553">meses.</text>
+<line x1="80" y1="1026" x2="1000" y2="1026" stroke="#C9A34C" stroke-width="2" opacity="0.6"/>
+<text x="80" y="1096" font-family="Helvetica,Arial,sans-serif" font-size="38" font-weight="bold" fill="#AA5A16">Somados: R$ 1.775,40. Nenhum dos</text>
+<text x="80" y="1146" font-family="Helvetica,Arial,sans-serif" font-size="38" font-weight="bold" fill="#AA5A16">dois é juros.</text>
+<text x="80" y="1560" font-family="Helvetica,Arial,sans-serif" font-size="26" font-weight="bold" fill="#696960" opacity="0.7">VTR CONSÓRCIOS</text>
+</svg>
