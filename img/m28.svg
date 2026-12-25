@@ -11,7 +11,7 @@
 <circle cx="96" cy="792" r="8" fill="#C9A34C"/>
 <text x="130" y="806" font-family="Helvetica,Arial,sans-serif" font-size="36" fill="#3A4553">Se sobrar saldo no fundo de reserva, o</text>
 <text x="130" y="852" font-family="Helvetica,Arial,sans-serif" font-size="36" fill="#3A4553">contrato diz como ele volta para o</text>
-<text x="130" y="898" font-family="Helvetica,Arial,sans-serif">grupo.</text>
+<text x="130" y="898" font-family="Helvetica,Arial,sans-serif" font-size="36" fill="#3A4553">grupo.</text>
 <circle cx="96" cy="964" r="8" fill="#C9A34C"/>
 <text x="130" y="978" font-family="Helvetica,Arial,sans-serif" font-size="36" fill="#3A4553">Guarde os comprovantes: prestação de</text>
 <text x="130" y="1024" font-family="Helvetica,Arial,sans-serif" font-size="36" fill="#3A4553">contas é um direito seu.</text>
