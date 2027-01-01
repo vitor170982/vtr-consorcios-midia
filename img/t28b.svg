@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+<rect width="1080" height="1920" fill="#F6F3EC"/>
+<rect x="0" y="0" width="1080" height="14" fill="#C9A34C"/>
+<text x="80" y="330" font-family="Helvetica,Arial,sans-serif" font-size="34" font-weight="bold" fill="#AA5A16" letter-spacing="4">PARCELA ATÉ A CONTEMPLAÇÃO</text>
+<text x="80" y="440" font-family="Helvetica,Arial,sans-serif" font-size="66" font-weight="bold" fill="#1A2433">Sete faixas.</text>
+<text x="80" y="520" font-family="Helvetica,Arial,sans-serif" font-size="66" font-weight="bold" fill="#1A2433">Um contrato.</text>
+<circle cx="96" cy="616" r="8" fill="#C9A34C"/>
+<text x="130" y="630" font-family="Helvetica,Arial,sans-serif" font-size="36" fill="#3A4553">R$ 80 mil — R$ 271,04/mês</text>
+<circle cx="96" cy="692" r="8" fill="#C9A34C"/>
+<text x="130" y="706" font-family="Helvetica,Arial,sans-serif" font-size="36" fill="#3A4553">R$ 100 mil — R$ 338,80/mês</text>
+<circle cx="96" cy="768" r="8" fill="#C9A34C"/>
+<text x="130" y="782" font-family="Helvetica,Arial,sans-serif" font-size="36" fill="#3A4553">R$ 200 mil — R$ 677,60/mês</text>
+<circle cx="96" cy="844" r="8" fill="#C9A34C"/>
+<text x="130" y="858" font-family="Helvetica,Arial,sans-serif" font-size="36" fill="#3A4553">R$ 300 mil — R$ 1.016,40/mês</text>
+<circle cx="96" cy="920" r="8" fill="#C9A34C"/>
+<text x="130" y="934" font-family="Helvetica,Arial,sans-serif" font-size="36" fill="#3A4553">R$ 500 mil — R$ 1.694,00/mês</text>
+<circle cx="96" cy="996" r="8" fill="#C9A34C"/>
+<text x="130" y="1010" font-family="Helvetica,Arial,sans-serif" font-size="36" fill="#3A4553">R$ 800 mil — R$ 2.710,40/mês</text>
+<circle cx="96" cy="1072" r="8" fill="#C9A34C"/>
+<text x="130" y="1086" font-family="Helvetica,Arial,sans-serif" font-size="36" fill="#3A4553">R$ 1 milhão — R$ 3.373,00/mês</text>
+<text x="80" y="1178" font-family="Helvetica,Arial,sans-serif" font-size="34" font-weight="bold" fill="#AA5A16">Tabela oficial Ademicon USA. Sujeito a</text>
+<text x="80" y="1224" font-family="Helvetica,Arial,sans-serif" font-size="34" font-weight="bold" fill="#AA5A16">grupos e cotas disponíveis.</text>
+<text x="80" y="1560" font-family="Helvetica,Arial,sans-serif" font-size="26" font-weight="bold" fill="#696960" opacity="0.7">VTR CONSÓRCIOS</text>
+</svg>
